@@ -2,6 +2,7 @@
 
 pluginManagement {
   includeBuild("convention-plugins")
+  includeBuild("plugin")
   repositories {
     google()
     mavenCentral()
